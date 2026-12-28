@@ -1,10 +1,12 @@
-<!-- Devote Radio brand logo will be added here -->
-
-# Devote Radio
+<h1>
+  <img src="Red%20D%20-%20Transparent.png"
+       alt="" width="36" align="absmiddle">
+  Devote Radio
+</h1>
 
 **Official GitHub organisation of Devote Radio Limited.**
 
-This organisation is jointly managed by the Commercial
+This organisation is jointly managed by the Commercial 
 & Technology departments, supporting the development,
 management and continuous improvement of Devote Radio's
 digital platforms and broadcasting infrastructure.
