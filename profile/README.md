@@ -37,7 +37,7 @@ to authorised personnel.
 ## Contact & Information
 
 - **Website:** [www.devote.radio](https://www.devote.radio/)
-- **Email:** [mdo@devote.radio](mailto:mdo@devote.radio)
+- **Email:** [mdo@devoteradio.co.uk](mailto:mdo@devoteradio.co.uk)
 - **Social media:** [@thisisdevote](https://www.instagram.com/thisisdevote/)
 
 ---
